@@ -1,0 +1,8 @@
+# AI and text/data-mining use is not permitted.
+train: no
+inference: no
+search: no
+commercial-use: no
+text-and-data-mining: no
+license: all-rights-reserved
+policy: usage-policy.txt

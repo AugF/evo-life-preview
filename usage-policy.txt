@@ -1,0 +1,9 @@
+Copyright (c) 2026 AugF. All rights reserved.
+
+未经事先书面授权，禁止商用、转载、自动抓取、批量收集、建立数据集、
+文本与数据挖掘，以及用于 AI/机器学习的训练、微调、评估、对齐、推理
+或模型改进。内容可被技术访问不代表授予任何许可。
+
+No commercial use, redistribution, automated scraping, bulk collection,
+dataset creation, text and data mining, or AI/ML use is permitted without
+prior written authorization. Technical accessibility grants no license.
